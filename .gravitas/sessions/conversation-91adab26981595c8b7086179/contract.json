@@ -1,0 +1,12 @@
+{
+  "mode": "implement",
+  "objective": "Audit the entire Google Antigravity environment.\n\nIdentify and list ALL installed and available:\n- MCP Servers & Connectors\n- Agent Skills\n- Plugins & Extensions\n- CLI Tools\n- Browser Automation Tools\n- Coding Agents\n- Integrations\n\nVerify each tool's actual installation and working status. Do not assume anything is installed without checking.\n\nOutput ONLY one clean Markdown table with these columns:\n\n| # | Tool / Connector | Category | Installation Status | Working Status |\n\nStrict rules:\n- No explanations.\n- No introductions or conclusions.\n- No recommendations.\n- No fabricated entries.\n- Include failed and partially configured integrations.\n- Keep output short and accurate.",
+  "acceptance_criteria": [],
+  "allowed_write_scope": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI"
+  ],
+  "budget": "balanced",
+  "advisory": true,
+  "provisional": true,
+  "session_key": "conversation-91adab26981595c8b7086179"
+}

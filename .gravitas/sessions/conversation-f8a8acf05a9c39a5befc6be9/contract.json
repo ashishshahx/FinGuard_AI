@@ -1,0 +1,12 @@
+{
+  "mode": "implement",
+  "objective": "Remove AI engine ready & system ready option from navbar \nMake ui light mode and use modern font with consistency and phont size ko thoda bada kro abhi bahut jagah pe small lag rha hai",
+  "acceptance_criteria": [],
+  "allowed_write_scope": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI"
+  ],
+  "budget": "balanced",
+  "advisory": true,
+  "provisional": true,
+  "session_key": "conversation-f8a8acf05a9c39a5befc6be9"
+}

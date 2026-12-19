@@ -1,0 +1,27 @@
+{
+  "task_id": "conversation-6cd8e0ce79dd0b25fd3a6f8a",
+  "session_key": "conversation-6cd8e0ce79dd0b25fd3a6f8a",
+  "contract": "./contract.json",
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\title>.*?<\\title>').Value"
+  ],
+  "known_failures": [],
+  "read_files": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\AGENT.md",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\README.md",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\backend\\main.py",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\.env.local",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\README.md",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\package.json"
+  ],
+  "background_tasks": [],
+  "impact_graph": {},
+  "last_successful_action": null,
+  "next_action": "Begin reconnaissance; formalize criteria for strict verification",
+  "created_at": "2026-12-19T02:35:20.734913+00:00",
+  "last_updated": "2026-12-19T02:37:39.881576+00:00",
+  "verification_targets": []
+}

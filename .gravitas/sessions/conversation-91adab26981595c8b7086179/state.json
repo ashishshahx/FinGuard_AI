@@ -1,0 +1,80 @@
+{
+  "task_id": "conversation-91adab26981595c8b7086179",
+  "session_key": "conversation-91adab26981595c8b7086179",
+  "contract": "./contract.json",
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\$null"
+  ],
+  "known_failures": [
+    {
+      "tool": "call_mcp_tool",
+      "input_summary": {
+        "Arguments": {},
+        "ServerName": "mobbin",
+        "ToolName": "list_collections"
+      },
+      "fingerprint": "bf4274cad1d8a091",
+      "error": "",
+      "timestamp": "2026-12-17T03:27:58.475904+00:00"
+    },
+    {
+      "tool": "call_mcp_tool",
+      "input_summary": {
+        "Arguments": {},
+        "ServerName": "mobbin_mobbin",
+        "ToolName": "list_collections"
+      },
+      "fingerprint": "1255cb3690380658",
+      "error": "",
+      "timestamp": "2026-12-17T03:28:00.045223+00:00"
+    }
+  ],
+  "read_files": [
+    "C:\\Users\\Ashish\\.agent\\skills\\find-docs\\SKILL.md",
+    "C:\\Users\\Ashish\\.antigravity-ide\\extensions\\extensions.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity-cli\\log\\cli-20261217_085351.log",
+    "C:\\Users\\Ashish\\.gemini\\antigravity-cli\\settings.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity-cli\\skills\\juez\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\antigravity-cli\\skills\\maestro\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\antigravity-cli\\skills\\ralph\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\brain\\ad998e21-dcf5-42a1-872a-5782367a02c6\\.system_generated\\steps\\14\\output.txt",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\brain\\ad998e21-dcf5-42a1-872a-5782367a02c6\\.system_generated\\tasks\\task-51.log",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\builtin\\.manifest",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\builtin\\plugins\\swarm\\plugin.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\mcp\\context7\\resolve-library-id.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\mcp\\mobbin\\search_screens.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\skills\\obscura\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\bin\\agy.version.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\mcp_config.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\conductor\\plugin.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\gravitas-native\\hooks.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\gravitas-native\\plugin.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\linear\\mcp_config.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\linear\\plugin.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\gemini-extension.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\mcp.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\mcp_config.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\plugin.json",
+    "C:\\Users\\Ashish\\.gemini\\logs\\install.log",
+    "C:\\Users\\Ashish\\.gemini\\settings.json"
+  ],
+  "background_tasks": [],
+  "impact_graph": {
+    "$null": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    }
+  },
+  "last_successful_action": null,
+  "next_action": "Begin reconnaissance; formalize criteria for strict verification",
+  "created_at": "2026-12-17T03:26:10.366537+00:00",
+  "last_updated": "2026-12-17T03:33:37.315617+00:00",
+  "verification_targets": []
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "implement",
+  "objective": "Run code and provide me url",
+  "acceptance_criteria": [],
+  "allowed_write_scope": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI"
+  ],
+  "budget": "balanced",
+  "advisory": true,
+  "provisional": true,
+  "session_key": "conversation-13cd4ba557136257c1c58445"
+}

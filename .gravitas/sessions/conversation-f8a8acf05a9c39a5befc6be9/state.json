@@ -1,0 +1,1433 @@
+{
+  "task_id": "conversation-f8a8acf05a9c39a5befc6be9",
+  "session_key": "conversation-f8a8acf05a9c39a5befc6be9",
+  "contract": "./contract.json",
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\e2e\\browser-qa.mjs",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\eda\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\explainability\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\globals.css",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\graph\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\layout.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\prediction\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\upload\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaDistributionsSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaOverviewSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaQualitySection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaStatisticalSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainFeatureChart.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainSummaryCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainabilityWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\ForceGraphCanvas.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\ForceGraphCanvasInner.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\GraphAnalyticsPanels.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\GraphWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\AppShell.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\Header.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\MobileSidebar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\Sidebar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\overview\\HomeLanding.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\overview\\OverviewDashboard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\BatchPredictionPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\PredictionResultCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\PredictionWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\SinglePredictionPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\CheckFraudModal.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\DatasetSelectBar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\EmptyState.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\ErrorBanner.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\KpiCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\Logo.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\PageHeader.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\SegmentedTabs.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\SystemReadinessPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\WorkspaceSkeleton.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\badge.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\button.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\card.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\dialog.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\sheet.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\table.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\StoredDatasetsPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadDropzone.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadResultPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\config\\navigation.ts",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\lib\\chart-theme.ts"
+  ],
+  "known_failures": [
+    {
+      "tool": "write_to_file",
+      "input_summary": {
+        "Edits": [
+          {
+            "Replacement": "          <div>\n            <h2\n              id=\"system-readiness-heading\"\n              className=\"text-base font-semibold text-foreground\"\n            >\n              Platform Readiness &amp; Model Health\n            </h2>\n            <p className=\"text-sm text-muted-foreground\">\n              Real-time status from{\" \"}\n              <code className=\"font-mono text-xs\">{API_BASE_URL}/api/health</code>{\" \"}\n              and <code className=\"font-mono text-xs\">/api/datasets</code>",
+            "Target": "          <div>\n            <h2\n              id=\"system-readiness-heading\"\n              className=\"text-sm font-semibold text-foreground\"\n            >\n              Platform Readiness &amp; Model Health\n            </h2>\n            <p className=\"text-xs text-muted-foreground\">\n              Real-time status from{\" \"}\n              <code className=\"font-mono text-[11px]\">{API_BASE_URL}/api/health</code>{\" \"}\n              and <code className=\"font-mono text-[11px]\">/api/datasets</code>"
+          },
+          {
+            "Replacement": "        <div\n          role=\"alert\"\n          className=\"flex items-start gap-3 rounded-xl border border-[var(--status-fraud-border)] bg-[var(--status-fraud-muted)] p-4 text-sm text-[var(--status-fraud)]\"\n        >",
+            "Target": "        <div\n          role=\"alert\"\n          className=\"flex items-start gap-3 rounded-xl border border-[var(--status-fraud-border)] bg-[var(--status-fraud-muted)] p-3.5 text-xs text-[var(--status-fraud)]\"\n        >"
+          },
+          {
+            "Replacement": "              <CardDescription className=\"flex items-center gap-1.5 text-xs font-medium\">\n                <Server className=\"size-3.5\" aria-hidden=\"true\" />\n                Backend API\n              </CardDescription>\n              <StatusIndicator state={connectionState} />\n            </div>\n            <CardTitle className=\"text-base\">\n              {connectionState === \"connected\"\n                ? \"FastAPI Online\"\n                : connectionState === \"checking\"\n                ? \"Checking...\"\n                : \"Offline\"}\n            </CardTitle>\n          </CardHeader>\n          <CardContent className=\"text-sm text-muted-foreground\">",
+            "Target": "              <CardDescription className=\"flex items-center gap-1.5 text-[11px] font-medium\">\n                <Server className=\"size-3.5\" aria-hidden=\"true\" />\n                Backend API\n              </CardDescription>\n              <StatusIndicator state={connectionState} />\n            </div>\n            <CardTitle className=\"text-base\">\n              {connectionState === \"connected\"\n                ? \"FastAPI Online\"\n                : connectionState === \"checking\"\n                ? \"Checking...\"\n                : \"Offline\"}\n            </CardTitle>\n          </CardHeader>\n          <CardContent className=\"text-xs text-muted-foreground\">"
+          },
+          {
+            "Replacement": "              <CardDescription className=\"flex items-center gap-1.5 text-xs font-medium\">\n                <Cpu className=\"size-3.5\" aria-hidden=\"true\" />\n                GAT Model Checkpoint\n              </CardDescription>",
+            "Target": "              <CardDescription className=\"flex items-center gap-1.5 text-[11px] font-medium\">\n                <Cpu className=\"size-3.5\" aria-hidden=\"true\" />\n                GAT Model Checkpoint\n              </CardDescription>"
+          },
+          {
+            "Replacement": "          <CardContent className=\"text-sm text-muted-foreground\">",
+            "Target": "          <CardContent className=\"text-xs text-muted-foreground\">"
+          },
+          {
+            "Replacement": "              <CardDescription className=\"flex items-center gap-1.5 text-xs font-medium\">\n                <Database className=\"size-3.5\" aria-hidden=\"true\" />\n                Datasets\n              </CardDescription>",
+            "Target": "              <CardDescription className=\"flex items-center gap-1.5 text-[11px] font-medium\">\n                <Database className=\"size-3.5\" aria-hidden=\"true\" />\n                Datasets\n              </CardDescription>"
+          },
+          {
+            "Replacement": "          <CardContent className=\"text-sm text-muted-foreground\">",
+            "Target": "          <CardContent className=\"text-xs text-muted-foreground\">"
+          },
+          {
+            "Replacement": "          {health?.model_metadata && (\n            <div className=\"rounded-xl border border-border bg-surface-subtle p-4\">\n              <p className=\"text-xs font-semibold tracking-wide text-muted-foreground uppercase\">\n                Active GAT Input Schema ({health.model_metadata.input_dim} features)\n              </p>\n              <div className=\"mt-2.5 flex flex-wrap gap-1.5\">\n                {health.model_metadata.feature_columns.map((col) => {\n                  const isLink =\n                    health.model_metadata?.relationship_columns.includes(col);\n                  return (\n                    <Badge\n                      key={col}\n                      variant=\"outline\"\n                      className={\n                        isLink\n                          ? \"border-primary/40 bg-accent font-mono text-xs text-primary\"\n                          : \"border-border bg-card font-mono text-xs text-muted-foreground\"\n                      }\n                    >",
+            "Target": "          {health?.model_metadata && (\n            <div className=\"rounded-xl border border-border bg-[#0b111d] p-3.5\">\n              <p className=\"text-[11px] font-semibold tracking-wide text-muted-foreground uppercase\">\n                Active GAT Input Schema ({health.model_metadata.input_dim} features)\n              </p>\n              <div className=\"mt-2 flex flex-wrap gap-1.5\">\n                {health.model_metadata.feature_columns.map((col) => {\n                  const isLink =\n                    health.model_metadata?.relationship_columns.includes(col);\n                  return (\n                    <Badge\n                      key={col}\n                      variant=\"outline\"\n                      className={\n                        isLink\n                          ? \"border-primary/40 bg-accent font-mono text-[11px] text-primary\"\n                          : \"border-border bg-card font-mono text-[11px] text-muted-foreground\"\n                      }\n                    >"
+          }
+        ],
+        "Path": "c:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\SystemReadinessPanel.tsx"
+      },
+      "fingerprint": "1c718a68a239bea3",
+      "error": "",
+      "timestamp": "2026-12-17T04:28:31.183334+00:00"
+    },
+    {
+      "tool": "call_mcp_tool",
+      "input_summary": {
+        "Arguments": {
+          "limit": 6,
+          "output_destination": "code",
+          "query": "fintech SaaS hero section with call to action button",
+          "task_intent": "Rebuild fraud detection SaaS UI to be simple and non-technical with a hero section CTA"
+        },
+        "ServerName": "mobbin",
+        "ToolName": "search_sections"
+      },
+      "fingerprint": "8a0f4a048eb8d136",
+      "error": "",
+      "timestamp": "2026-12-17T04:55:07.958698+00:00"
+    },
+    {
+      "tool": "call_mcp_tool",
+      "input_summary": {
+        "Arguments": {
+          "limit": 6,
+          "mode": "standard",
+          "output_destination": "code",
+          "platform": "web",
+          "query": "fintech SaaS feature grid section",
+          "task_intent": "Rebuild fraud detection SaaS UI to be simple and non-technical with a hero section CTA"
+        },
+        "ServerName": "mobbin",
+        "ToolName": "search_screens"
+      },
+      "fingerprint": "83839b1d7f20f3b8",
+      "error": "",
+      "timestamp": "2026-12-17T04:55:08.979292+00:00"
+    },
+    {
+      "tool": "call_mcp_tool",
+      "input_summary": {
+        "Arguments": {
+          "limit": 6,
+          "mode": "deep",
+          "output_destination": "code",
+          "platform": "web",
+          "query": "CSV file upload or manual entry option",
+          "task_intent": "Rebuild fraud detection SaaS UI to be simple and non-technical with a hero section CTA"
+        },
+        "ServerName": "mobbin",
+        "ToolName": "search_screens"
+      },
+      "fingerprint": "e17defbb20b3d3f7",
+      "error": "",
+      "timestamp": "2026-12-17T04:55:09.982885+00:00"
+    }
+  ],
+  "read_files": [
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\brain\\87b277f4-69f7-455f-bb89-ace397f7995f\\.system_generated\\steps\\34\\output.txt",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\brain\\87b277f4-69f7-455f-bb89-ace397f7995f\\.system_generated\\steps\\65\\output.txt",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\mcp\\mobbin\\search_flows.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\mcp\\mobbin\\search_screens.json",
+    "C:\\Users\\Ashish\\.gemini\\antigravity\\mcp\\mobbin\\search_sections.json",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\gravitas-native\\skills\\gravitas\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\skills\\best-practices\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\skills\\redesign-screen\\SKILL.md",
+    "C:\\Users\\Ashish\\.gemini\\config\\plugins\\mobbin\\skills\\search\\SKILL.md",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\README.md",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\backend\\core\\config.py",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\backend\\main.py",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\.env.local",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\e2e\\browser-qa.mjs",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\package.json",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\eda\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\error.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\explainability\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\globals.css",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\graph\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\layout.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\loading.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\not-found.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\prediction\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\app\\upload\\page.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaDistributionsSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaOverviewSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaQualitySection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaStatisticalSection.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\eda\\EdaWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainFeatureChart.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainSummaryCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\explainability\\ExplainabilityWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\ForceGraphCanvas.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\ForceGraphCanvasInner.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\GraphAnalyticsPanels.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\graph\\GraphWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\AppShell.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\Header.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\MobileSidebar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\layout\\Sidebar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\overview\\HomeLanding.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\overview\\OverviewDashboard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\BatchPredictionPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\PredictionResultCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\PredictionWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\prediction\\SinglePredictionPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\CheckFraudModal.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\DatasetSelectBar.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\EmptyState.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\ErrorBanner.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\KpiCard.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\Logo.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\PageHeader.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\SegmentedTabs.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\StatusIndicator.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\SystemReadinessPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\WorkspaceSkeleton.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\shared\\__tests__\\components.test.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\badge.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\button.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\card.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\dialog.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\sheet.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\ui\\table.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\StoredDatasetsPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadDropzone.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadResultPanel.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\components\\upload\\UploadWorkspace.tsx",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\config\\navigation.ts",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\lib\\chart-theme.ts",
+    "C:\\Users\\Ashish\\iashish\\FinGuard AI\\frontend\\src\\lib\\constants.ts"
+  ],
+  "background_tasks": [],
+  "impact_graph": {
+    "frontend/e2e/browser-qa.mjs": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/eda/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/explainability/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/globals.css": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/graph/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/layout.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/prediction/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/app/upload/page.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "frontend/src/components/eda/EdaDistributionsSection.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EdaDistributionsSectionProps",
+        "EdaDistributionsSection"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/eda/EdaOverviewSection.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EdaOverviewSectionProps",
+        "EdaOverviewSection"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/eda/EdaQualitySection.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EdaQualitySectionProps",
+        "EdaQualitySection"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/eda/EdaStatisticalSection.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EdaStatisticalSectionProps",
+        "getCorrelationCellStyle",
+        "EdaStatisticalSection"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/eda/EdaWorkspace.tsx": {
+      "callers": [
+        "frontend/.next/server/app/eda/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__c105f4dc._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/src/app/eda/page.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EdaTab",
+        "EdaWorkspace"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/explainability/ExplainFeatureChart.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ExplainFeatureChartProps",
+        "ExplainFeatureChart"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/explainability/ExplainSummaryCard.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ExplainSummaryCardProps",
+        "ExplainSummaryCard"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/explainability/ExplainabilityWorkspace.tsx": {
+      "callers": [
+        "frontend/.next/server/app/explainability/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__e0c04784._.js",
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_components_graph_ForceGraphCanvasInner_tsx_4a157e58._.js",
+        "frontend/src/app/explainability/page.tsx",
+        "frontend/src/components/graph/ForceGraphCanvasInner.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "edgeKey",
+        "ExplainabilityWorkspace"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/graph/ForceGraphCanvas.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ForceGraphCanvas"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/graph/ForceGraphCanvasInner.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_components_graph_ForceGraphCanvasInner_tsx_4a157e58._.js",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/ForceGraphCanvas.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ForceGraphMethods",
+        "LinkObject",
+        "NodeObject",
+        "CanvasNode",
+        "CanvasLink",
+        "ForceGraphCanvasProps",
+        "resolveEndpointId",
+        "edgeKey"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/graph/GraphAnalyticsPanels.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/src/components/graph/GraphWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "GraphAnalyticsPanelsProps",
+        "AnalyticsTab",
+        "GraphAnalyticsPanels"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/graph/GraphWorkspace.tsx": {
+      "callers": [
+        "frontend/.next/server/app/graph/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__69d2bd71._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/src/app/graph/page.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "GraphWorkspace"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/layout/AppShell.tsx": {
+      "callers": [
+        "frontend/.next/server/app/eda/page_client-reference-manifest.js",
+        "frontend/.next/server/app/explainability/page_client-reference-manifest.js",
+        "frontend/.next/server/app/graph/page_client-reference-manifest.js",
+        "frontend/.next/server/app/page_client-reference-manifest.js",
+        "frontend/.next/server/app/prediction/page_client-reference-manifest.js",
+        "frontend/.next/server/app/upload/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__1ad9ae0b._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/app/layout.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "AppShell"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/layout/Header.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/layout/AppShell.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "HeaderProps",
+        "Header"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/layout/MobileSidebar.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/layout/AppShell.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "MobileSidebarProps",
+        "MobileSidebar"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/layout/Sidebar.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "SidebarProps",
+        "Sidebar",
+        "SidebarLink"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/overview/HomeLanding.tsx": {
+      "callers": [
+        "frontend/.next/server/app/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__02698b44._.js",
+        "frontend/.next/server/chunks/ssr/_06751420._.js",
+        "frontend/.next/static/chunks/_8c98edd1._.js",
+        "frontend/src/app/page.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "HomeLanding"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/overview/OverviewDashboard.tsx": {
+      "callers": [],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "OverviewChartMode",
+        "QueueFilter",
+        "OverviewDashboard"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/prediction/BatchPredictionPanel.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "BatchPredictionPanelProps",
+        "BatchSourceMode",
+        "BatchPredictionPanel"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/prediction/PredictionResultCard.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "tests": [
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "PredictionResultCardProps",
+        "PredictionResultCard"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/prediction/PredictionWorkspace.tsx": {
+      "callers": [
+        "frontend/.next/server/app/prediction/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__185577f9._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/src/app/prediction/page.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "PredictionTab",
+        "PredictionWorkspace"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/prediction/SinglePredictionPanel.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "SinglePredictionPanelProps",
+        "SingleInputMode",
+        "SinglePredictionPanel"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/CheckFraudModal.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/server/chunks/ssr/_06751420._.js",
+        "frontend/.next/static/chunks/_8c98edd1._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/layout/AppShell.tsx",
+        "frontend/src/components/overview/HomeLanding.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "CheckFraudModalProps",
+        "CheckFraudModal"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/DatasetSelectBar.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "DatasetSelectProps",
+        "DatasetSelect",
+        "NoDatasetEmptyState"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/EmptyState.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/_b652b2d4._.js",
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/app/not-found.tsx",
+        "frontend/src/components/shared/DatasetSelectBar.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "EmptyStateProps",
+        "EmptyState"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/ErrorBanner.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/eda/EdaStatisticalSection.tsx",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "tests": [
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ErrorBannerProps",
+        "ErrorBanner"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/KpiCard.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaDistributionsSection.tsx",
+        "frontend/src/components/eda/EdaOverviewSection.tsx",
+        "frontend/src/components/eda/EdaStatisticalSection.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx",
+        "frontend/src/components/shared/__tests__/components.test.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx"
+      ],
+      "tests": [
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "KpiTone",
+        "KpiCardProps",
+        "KpiCard"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/Logo.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/layout/Header.tsx",
+        "frontend/src/components/layout/MobileSidebar.tsx",
+        "frontend/src/components/layout/Sidebar.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "LogoProps",
+        "Logo"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/PageHeader.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__185577f9._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__69d2bd71._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__c105f4dc._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__e0c04784._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__f3a57a19._.js",
+        "frontend/src/app/eda/page.tsx",
+        "frontend/src/app/explainability/page.tsx",
+        "frontend/src/app/graph/page.tsx",
+        "frontend/src/app/prediction/page.tsx",
+        "frontend/src/app/upload/page.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "PageHeaderProps",
+        "PageHeader"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/SegmentedTabs.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphAnalyticsPanels.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/__tests__/components.test.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx"
+      ],
+      "tests": [
+        "frontend/src/components/shared/__tests__/components.test.tsx"
+      ],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "SegmentedTabItem",
+        "SegmentedTabsProps",
+        "SegmentedTabs"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/SystemReadinessPanel.tsx": {
+      "callers": [
+        "frontend/src/components/overview/OverviewDashboard.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "SystemReadinessPanel",
+        "SystemReadinessDialog"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/shared/WorkspaceSkeleton.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "WorkspaceSkeletonProps",
+        "WorkspaceSkeleton"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/badge.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__185577f9._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__69d2bd71._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__c105f4dc._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__e0c04784._.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__f3a57a19._.js",
+        "frontend/.next/server/chunks/ssr/_06751420._.js",
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/_8c98edd1._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaDistributionsSection.tsx",
+        "frontend/src/components/eda/EdaOverviewSection.tsx",
+        "frontend/src/components/eda/EdaQualitySection.tsx",
+        "frontend/src/components/eda/EdaStatisticalSection.tsx",
+        "frontend/src/components/explainability/ExplainSummaryCard.tsx",
+        "frontend/src/components/graph/GraphAnalyticsPanels.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/HomeLanding.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/PredictionResultCard.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/PageHeader.tsx",
+        "frontend/src/components/shared/SystemReadinessPanel.tsx",
+        "frontend/src/components/upload/StoredDatasetsPanel.tsx",
+        "frontend/src/components/upload/UploadDropzone.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Badge"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/button.tsx": {
+      "callers": [
+        "frontend/.next/server/app/eda/page_client-reference-manifest.js",
+        "frontend/.next/server/app/explainability/page_client-reference-manifest.js",
+        "frontend/.next/server/app/graph/page_client-reference-manifest.js",
+        "frontend/.next/server/app/page_client-reference-manifest.js",
+        "frontend/.next/server/app/prediction/page_client-reference-manifest.js",
+        "frontend/.next/server/app/upload/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/server/chunks/ssr/_06751420._.js",
+        "frontend/.next/server/chunks/ssr/_43c81a82._.js",
+        "frontend/.next/server/chunks/ssr/_b652b2d4._.js",
+        "frontend/.next/server/chunks/ssr/node_modules_@base-ui_react_fb830c48._.js",
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/_7127f255._.js",
+        "frontend/.next/static/chunks/_8c98edd1._.js",
+        "frontend/.next/static/chunks/node_modules_@base-ui_react_60eec4d5._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_components_graph_ForceGraphCanvasInner_tsx_4a157e58._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/app/error.tsx",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/ForceGraphCanvasInner.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/layout/Header.tsx",
+        "frontend/src/components/layout/MobileSidebar.tsx",
+        "frontend/src/components/layout/Sidebar.tsx",
+        "frontend/src/components/overview/HomeLanding.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/ErrorBanner.tsx",
+        "frontend/src/components/shared/SystemReadinessPanel.tsx",
+        "frontend/src/components/ui/dialog.tsx",
+        "frontend/src/components/ui/sheet.tsx",
+        "frontend/src/components/upload/OverwriteConfirmDialog.tsx",
+        "frontend/src/components/upload/StoredDatasetsPanel.tsx",
+        "frontend/src/components/upload/UploadDropzone.tsx",
+        "frontend/src/components/upload/UploadWorkspace.tsx",
+        "streamlit_pages/Fraud_Prediction.py"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Button"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/card.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaDistributionsSection.tsx",
+        "frontend/src/components/eda/EdaOverviewSection.tsx",
+        "frontend/src/components/eda/EdaQualitySection.tsx",
+        "frontend/src/components/eda/EdaStatisticalSection.tsx",
+        "frontend/src/components/explainability/ExplainFeatureChart.tsx",
+        "frontend/src/components/explainability/ExplainSummaryCard.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphAnalyticsPanels.tsx",
+        "frontend/src/components/graph/GraphWorkspace.tsx",
+        "frontend/src/components/overview/HomeLanding.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/PredictionResultCard.tsx",
+        "frontend/src/components/prediction/PredictionWorkspace.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/shared/SystemReadinessPanel.tsx",
+        "frontend/src/components/upload/StoredDatasetsPanel.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx",
+        "frontend/src/components/upload/UploadWorkspace.tsx",
+        "graph/graph_builder.py",
+        "preprocessing/feature_engineering.py",
+        "streamlit_pages/Home.py"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Card",
+        "CardHeader",
+        "CardTitle",
+        "CardDescription",
+        "CardAction",
+        "CardContent",
+        "CardFooter"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/dialog.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/server/chunks/ssr/node_modules_@base-ui_react_fb830c48._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/node_modules_495c54cc._.js",
+        "frontend/.next/static/chunks/node_modules_93bcd56b._.js",
+        "frontend/.next/static/chunks/node_modules_@base-ui_react_60eec4d5._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/shared/CheckFraudModal.tsx",
+        "frontend/src/components/shared/SystemReadinessPanel.tsx",
+        "frontend/src/components/ui/sheet.tsx",
+        "frontend/src/components/upload/OverwriteConfirmDialog.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Dialog",
+        "DialogTrigger",
+        "DialogPortal",
+        "DialogClose",
+        "DialogOverlay",
+        "DialogContent",
+        "DialogHeader",
+        "DialogFooter",
+        "DialogTitle",
+        "DialogDescription"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/sheet.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/layout/MobileSidebar.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Sheet",
+        "SheetTrigger",
+        "SheetClose",
+        "SheetPortal",
+        "SheetOverlay",
+        "SheetContent",
+        "SheetHeader",
+        "SheetFooter",
+        "SheetTitle",
+        "SheetDescription"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/ui/table.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_283c7a32._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_789391d1._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaDistributionsSection.tsx",
+        "frontend/src/components/eda/EdaOverviewSection.tsx",
+        "frontend/src/components/eda/EdaQualitySection.tsx",
+        "frontend/src/components/eda/EdaWorkspace.tsx",
+        "frontend/src/components/explainability/ExplainFeatureChart.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/graph/GraphAnalyticsPanels.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "Table",
+        "TableHeader",
+        "TableBody",
+        "TableFooter",
+        "TableRow",
+        "TableHead",
+        "TableCell",
+        "TableCaption"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/upload/StoredDatasetsPanel.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/upload/UploadWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "StoredDatasetsPanel"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/upload/UploadDropzone.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/prediction/BatchPredictionPanel.tsx",
+        "frontend/src/components/upload/UploadWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "UploadDropzoneProps",
+        "UploadDropzone"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/upload/UploadResultPanel.tsx": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/upload/UploadWorkspace.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "ResultTab",
+        "UploadResultPanelProps",
+        "UploadResultPanel"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/components/upload/UploadWorkspace.tsx": {
+      "callers": [
+        "frontend/.next/server/app/upload/page_client-reference-manifest.js",
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__f3a57a19._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/app/upload/page.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "UploadWorkspace"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/config/navigation.ts": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/[root-of-the-server]__07e722f3._.js",
+        "frontend/.next/static/chunks/src_e3fbdbea._.js",
+        "frontend/src/components/layout/NavIcon.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "NavIconKey",
+        "NavRouteItem",
+        "getRouteMeta"
+      ],
+      "co_changed": []
+    },
+    "frontend/src/lib/chart-theme.ts": {
+      "callers": [
+        "frontend/.next/server/chunks/ssr/src_0452614e._.js",
+        "frontend/.next/server/chunks/ssr/src_4ff648b5._.js",
+        "frontend/.next/server/chunks/ssr/src_5544455e._.js",
+        "frontend/.next/server/chunks/ssr/src_8542ec67._.js",
+        "frontend/.next/static/chunks/src_0fb7387c._.js",
+        "frontend/.next/static/chunks/src_783fa486._.js",
+        "frontend/.next/static/chunks/src_8cc007e0._.js",
+        "frontend/.next/static/chunks/src_f0cdcaa6._.js",
+        "frontend/src/components/eda/EdaDistributionsSection.tsx",
+        "frontend/src/components/eda/EdaOverviewSection.tsx",
+        "frontend/src/components/eda/EdaStatisticalSection.tsx",
+        "frontend/src/components/explainability/ExplainFeatureChart.tsx",
+        "frontend/src/components/explainability/ExplainabilityWorkspace.tsx",
+        "frontend/src/components/overview/OverviewDashboard.tsx",
+        "frontend/src/components/prediction/SinglePredictionPanel.tsx",
+        "frontend/src/components/upload/UploadResultPanel.tsx"
+      ],
+      "tests": [],
+      "config": [
+        "frontend/package.json",
+        "frontend/tsconfig.json"
+      ],
+      "importers": [],
+      "symbols": [
+        "formatNumber",
+        "formatCurrencyLike",
+        "formatCellValue"
+      ],
+      "co_changed": []
+    }
+  },
+  "last_successful_action": null,
+  "next_action": "Begin reconnaissance; formalize criteria for strict verification",
+  "created_at": "2026-12-17T04:21:49.036506+00:00",
+  "last_updated": "2026-12-17T05:25:41.376488+00:00",
+  "verification_targets": [
+    "frontend/package.json",
+    "frontend/src/components/shared/__tests__/components.test.tsx",
+    "frontend/tsconfig.json"
+  ]
+}

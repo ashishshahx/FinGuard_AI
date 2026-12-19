@@ -1,0 +1,2 @@
+{"tool": "call_mcp_tool", "input_summary": {"Arguments": {}, "ServerName": "mobbin", "ToolName": "list_collections"}, "fingerprint": "bf4274cad1d8a091", "error": "", "timestamp": "2026-12-17T03:27:58.475904+00:00"}
+{"tool": "call_mcp_tool", "input_summary": {"Arguments": {}, "ServerName": "mobbin_mobbin", "ToolName": "list_collections"}, "fingerprint": "1255cb3690380658", "error": "", "timestamp": "2026-12-17T03:28:00.045223+00:00"}

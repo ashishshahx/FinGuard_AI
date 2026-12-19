@@ -1,0 +1,472 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans), "Inter", "Times New Roman", sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-heading: var(--font-sans), "Inter", "Times New Roman", sans-serif;
+  --font-editorial: "Times New Roman", Times, serif;
+
+  /* Brand & palette aliases */
+  --color-brand-bg: var(--bg);
+  --color-brand-surface: var(--surface);
+  --color-brand-surface-2: var(--surface-2);
+  --color-brand-accent-deep: var(--accent-deep);
+  --color-brand-accent-strong: var(--accent-strong);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-soft: var(--accent-soft);
+  --color-brand-ink: var(--color-1);
+  --color-brand-cobalt: var(--color-3);
+  --color-brand-magenta: var(--color-5);
+  --color-brand-azure: var(--color-7);
+  --color-brand-muted-ink: var(--color-8);
+  --color-brand-periwinkle: var(--color-9);
+  --color-brand-lavender-light: var(--color-10);
+  --color-brand-amber: var(--color-11);
+  --color-brand-rose: var(--color-12);
+  --color-brand-mint: var(--color-13);
+  --color-brand-lilac: var(--color-14);
+  --color-brand-snow: var(--color-17);
+
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-subtle: var(--surface-subtle);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 6px;
+  --radius-xl: 7px;
+  --radius-2xl: 16px;
+  --radius-3xl: 26px;
+  --radius-4xl: 28px;
+}
+
+:root {
+  /* ========================================================================
+     FinGuard AI Design System Tokens (Extracted Palette, Scale, Elevation)
+     ======================================================================== */
+  --bg: #FFFFFF;
+  --surface-2: #F1EFEA;
+  --surface: #FFFFFF;
+  --accent-deep: #3C3489;
+  --accent-strong: #5B53C8;
+  --brand-accent: #7F77DD;
+  --accent-soft: #ECEBFB;
+
+  --color-1: #0F0E16;
+  --color-3: #2B579A;
+  --color-5: #9C36B5;
+  --color-7: #378ADD;
+  --color-8: #A3A1B3;
+  --color-9: #B9B3F3;
+  --color-10: #C9C4FF;
+  --color-11: #F6C85F;
+  --color-12: #F3C1D3;
+  --color-13: #A6E3CD;
+  --color-14: #E9E6F5;
+  --color-17: #F2F1F7;
+
+  /* Spacing scale (base 4px) */
+  --space-1: 2px;
+  --space-2: 6px;
+  --space-3: 7px;
+  --space-4: 8px;
+  --space-5: 9px;
+  --space-6: 10px;
+  --space-7: 11px;
+  --space-8: 12px;
+  --space-9: 14px;
+  --space-10: 16px;
+  --space-11: 18px;
+  --space-12: 22px;
+  --space-13: 24px;
+  --space-14: 26px;
+  --space-15: 28px;
+  --space-16: 30px;
+  --space-17: 56px;
+  --space-18: 70px;
+  --space-19: 72px;
+  --space-20: 96px;
+
+  /* Global heading & description typography scale (reference: About section) */
+  --heading-font-size: 24px;
+  --heading-line-height: 32px;
+  --heading-font-size-sm: 30px;
+  --heading-line-height-sm: 38px;
+  --heading-font-weight: 700;
+
+  --description-font-size: 17px;
+  --description-line-height: 28px;
+  --description-font-weight: 400;
+
+  /* Shape tokens */
+  --radius: 16px;
+  --radius-asymmetric: 9px 20px 9px 9px;
+  --radius-6: 10px;
+  --radius-7: 16px;
+  --radius-8: 18px;
+  --radius-9: 26px;
+  --radius-10: 28px;
+  --radius-circle: 50%;
+  --radius-pill: 999px;
+
+  /* Elevation tokens */
+  --shadow-sm: rgb(233, 180, 63) 0px 4px 0px 0px inset;
+  --shadow-md: rgba(255, 255, 255, 0.09) 0px 2px 0px 0px, rgba(255, 255, 255, 0.09) 0px 0px 0px 1px inset;
+  --shadow-lg: rgba(28, 27, 34, 0.35) 0px 10px 22px -10px, rgba(255, 255, 255, 0.09) 0px 0px 0px 1px inset;
+  --shadow-xl: rgba(91, 83, 200, 0.7) 0px 12px 30px -10px, rgba(255, 255, 255, 0.25) 0px 1px 0px 0px inset;
+  --shadow-5: rgba(0, 0, 0, 0.7) 0px 30px 80px -30px, rgba(0, 0, 0, 0.5) 0px 8px 24px -12px;
+
+  /* Motion tokens */
+  --ease-spring: cubic-bezier(0.2, 1.4, 0.3, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Semantic UI role mappings (strictly derived from palette tokens) */
+  --background: var(--bg);
+  --foreground: var(--color-1);
+  --card: var(--surface);
+  --card-foreground: var(--color-1);
+  --popover: var(--surface);
+  --popover-foreground: var(--color-1);
+  --primary: var(--accent-strong);
+  --primary-foreground: var(--surface);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--color-1);
+  --muted: var(--surface-2);
+  --muted-foreground: color-mix(in srgb, var(--color-1) 66%, var(--color-8));
+  --accent: var(--accent-soft);
+  --accent-foreground: var(--accent-deep);
+  --destructive: var(--color-5);
+  --border: var(--color-14);
+  --input: color-mix(in srgb, var(--color-8) 42%, var(--color-14));
+  --ring: var(--accent-strong);
+
+  --chart-1: var(--accent-strong);
+  --chart-2: var(--color-7);
+  --chart-3: var(--color-8);
+  --chart-4: var(--color-11);
+  --chart-5: var(--color-5);
+
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--color-1);
+  --sidebar-primary: var(--accent-strong);
+  --sidebar-primary-foreground: var(--surface);
+  --sidebar-accent: var(--accent-soft);
+  --sidebar-accent-foreground: var(--accent-deep);
+  --sidebar-border: var(--color-14);
+  --sidebar-ring: var(--accent-strong);
+
+  /* FinGuard AI semantic domain tokens */
+  --surface-elevated: var(--surface);
+  --surface-subtle: var(--surface-2);
+
+  --status-fraud: color-mix(in srgb, var(--color-5) 78%, var(--color-1));
+  --status-fraud-muted: color-mix(in srgb, var(--color-12) 48%, var(--surface));
+  --status-fraud-border: color-mix(in srgb, var(--color-5) 32%, var(--color-12));
+
+  --status-non-fraud: var(--accent-deep);
+  --status-non-fraud-muted: color-mix(in srgb, var(--color-13) 42%, var(--surface));
+  --status-non-fraud-border: var(--color-13);
+
+  --status-warning: color-mix(in srgb, var(--color-1) 86%, var(--color-11));
+  --status-warning-muted: color-mix(in srgb, var(--color-11) 28%, var(--surface));
+  --status-warning-border: var(--color-11);
+
+  --status-info: var(--color-3);
+  --status-info-muted: var(--accent-soft);
+  --status-info-border: var(--color-9);
+}
+
+@keyframes drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes pill-sheen {
+  0%,
+  55% {
+    transform: translateX(-140%);
+  }
+  100% {
+    transform: translateX(140%);
+  }
+}
+
+.fg-hero-pill {
+  position: relative;
+  overflow: hidden;
+  box-shadow: none;
+  transition:
+    transform 0.28s var(--ease-expo),
+    border-color 0.28s ease,
+    background-color 0.28s ease;
+}
+
+.fg-hero-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 28%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 72%
+  );
+  transform: translateX(-140%);
+  animation: pill-sheen 5.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.fg-hero-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent-strong);
+}
+
+@keyframes hero-float-y {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes hero-dash-flow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-ring-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.fg-hero-float-card {
+  animation: hero-float-y 5.5s ease-in-out infinite;
+}
+
+.fg-hero-float-shield {
+  animation: hero-float-y 6.5s ease-in-out -1.8s infinite;
+}
+
+.fg-hero-float-outcome {
+  animation: hero-float-y 6s ease-in-out -3s infinite;
+}
+
+.fg-hero-flow-line {
+  animation: hero-dash-flow 2.8s linear infinite;
+}
+
+.fg-hero-ring-spin {
+  transform-origin: 238px 138px;
+  animation: hero-ring-spin 36s linear infinite;
+}
+
+.fg-drift-slow {
+  animation: drift 26s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans scroll-smooth;
+    color-scheme: light;
+    background-color: var(--bg);
+  }
+
+  body {
+    @apply text-foreground;
+    font-size: 14px;
+    line-height: 22.4px;
+    background-color: #FFFFFF;
+    background-image:
+      linear-gradient(to right, rgba(91, 83, 200, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(91, 83, 200, 0.03) 1px, transparent 1px),
+      radial-gradient(75% 48% at 50% -6%, rgba(127, 119, 221, 0.2), transparent 70%),
+      radial-gradient(50% 40% at 92% 14%, rgba(236, 235, 251, 0.95), transparent 65%),
+      linear-gradient(180deg, #FFFFFF 0%, #ECEBFB 52%, #FFFFFF 100%);
+    background-size: 36px 36px, 36px 36px, 100% 100%, 100% 100%, 100% 100%;
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer components {
+  .fg-heading {
+    font-family: var(--font-heading);
+    font-size: var(--heading-font-size);
+    line-height: var(--heading-line-height);
+    font-weight: var(--heading-font-weight);
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+  }
+
+  @media (min-width: 640px) {
+    .fg-heading {
+      font-size: var(--heading-font-size-sm);
+      line-height: var(--heading-line-height-sm);
+    }
+  }
+
+  .fg-description {
+    font-family: var(--font-sans);
+    font-size: var(--description-font-size);
+    line-height: var(--description-line-height);
+    font-weight: var(--description-font-weight);
+    color: var(--muted-foreground);
+  }
+}
+
+/* FinGuard AI form controls */
+.fg-select {
+  height: 2.625rem;
+  width: 100%;
+  border-radius: var(--radius-6);
+  border: 1px solid var(--input);
+  background-color: var(--surface);
+  padding-inline: var(--space-9);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-1);
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.fg-select option {
+  background-color: var(--surface);
+  color: var(--color-1);
+}
+
+.fg-select:hover:not(:disabled) {
+  border-color: var(--brand-accent);
+  background-color: var(--bg);
+}
+
+.fg-select:focus-visible {
+  outline: none;
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 3px rgba(91, 83, 200, 0.18);
+}
+
+.fg-select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.fg-input {
+  height: 2.625rem;
+  width: 100%;
+  border-radius: var(--radius-6);
+  border: 1px solid var(--input);
+  background-color: var(--surface);
+  font-size: 13px;
+  color: var(--color-1);
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.fg-input::placeholder {
+  color: var(--color-8);
+}
+
+.fg-input:hover:not(:disabled) {
+  border-color: var(--brand-accent);
+}
+
+.fg-input:focus-visible {
+  outline: none;
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 3px rgba(91, 83, 200, 0.18);
+}
+
+/* Crisp warm scrollbar styling */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(163, 161, 179, 0.55) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(163, 161, 179, 0.55);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(91, 83, 200, 0.72);
+}
